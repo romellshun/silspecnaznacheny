@@ -777,6 +777,31 @@ pre code { background: none; padding: 0; color: inherit; }
   color: var(--muted);
 }
 
+/* ---------- Памятка (крупное изображение) ---------- */
+.memo {
+  margin: 0 0 24px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.memo-open { display: block; cursor: zoom-in; background: var(--bg2); }
+.memo-open img { display: block; width: 100%; height: auto; }
+.memo figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  padding: 12px 14px;
+  border-top: 1px solid var(--border);
+  font-size: .8rem;
+  color: var(--muted);
+}
+.memo figcaption span { flex: 1 1 260px; }
+.memo figcaption .btn { flex: none; }
+
 /* ---------- Чек-листы ---------- */
 .checklist { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
 .checklist label {
