@@ -1,10 +1,10 @@
 /**
- * ДШР — приём результатов теста аттестации в Google Таблицу.
+ * ССНВП — приём результатов теста аттестации в Google Таблицу.
  *
  * Как развернуть — см. apps-script/README.md.
  *
  * Одна попытка на кандидата: повторное прохождение возможно только после
- * разрешения командира. Разрешения выдаются через меню «ДШР» в Google Таблице
+ * разрешения командира. Разрешения выдаются через меню «ССНВП» в Google Таблице
  * и хранятся на листе «Разрешения».
  *
  * Скрипт принимает POST с JSON-телом (Content-Type: text/plain),
@@ -365,7 +365,7 @@ function consumePermissions_(sheet, staticId, nickname, resultId) {
 
 function onOpen() {
   SpreadsheetApp.getUi()
-    .createMenu('ДШР')
+    .createMenu('ССНВП')
     .addItem('Разрешить повтор (выбранная строка)', 'menuAllowSelected')
     .addItem('Разрешить повтор (ввести вручную)…', 'menuAllowManual')
     .addItem('Отозвать разрешение (выбранная строка)', 'menuRevokeSelected')
